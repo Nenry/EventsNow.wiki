@@ -2,7 +2,7 @@
 * Root
     * App
         * NavBar
-        * MainPage (All to to rerender on here)
+        * MainPage (All to rerender on here)
         * Footer
 
 ## NavBar
