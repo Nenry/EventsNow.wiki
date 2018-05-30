@@ -13,25 +13,25 @@
 
 ## Event Main Page
 * EventIndexContainer
-     *EventIndexItem + SearchBar
+     * EventIndexItem + SearchBar
 ![](https://github.com/Nenry/EventsNow/blob/master/Wireframes/MainPage%20(1).png?raw=true)
 
 
 ## Session Page
 * SessionContainer
-    *EmailForm
-        *SignUpForm + SignInForm
+    * EmailForm
+        * SignUpForm + SignInForm
 ![](https://github.com/Nenry/EventsNow/blob/master/Wireframes/SessionForm%20(2).png?raw=true)
 
 ## Event Creation/Update
-*EventNewEditContainer
-    *EventEditForm +Publish/Edit Buttons
+* EventNewEditContainer
+    * EventEditForm +Publish/Edit Buttons
 ![](https://github.com/Nenry/EventsNow/blob/master/Wireframes/NeworEditPage.png?raw=true)
 
 
 ## Event Show Page
-*EventShowContainer
-   *Edit/Delete Buttons
+* EventShowContainer
+   * Edit/Delete Buttons
 ![](https://github.com/Nenry/EventsNow/blob/master/Wireframes/ShowPage.png?raw=true)
  
 
