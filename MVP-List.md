@@ -1,7 +1,7 @@
-
-1. Events
-2. Registration / Tickets
-3. Categories
-4. Bookmark events
-5*. Bonus: Google Maps integration
-6*. Bonus: SearchTo be entered
+1. New account creation, login, and guest/demo login
+2. A production README
+3. Hosting on Heroku
+4. Events
+5. Registration / Tickets
+6. Categories
+7. Bookmark events
