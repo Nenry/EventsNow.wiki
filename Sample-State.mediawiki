@@ -1,0 +1,43 @@
+{
+ entities: {
+    events: {
+      1: {
+        id: 1,
+        body: "description",
+        author_id : 5,
+        date: '5/1/2001',
+        location: "123 sesame way..."  
+      },
+      2: {
+        id: 2,
+        body: "description2",
+        author_id: 28,
+        date: 10/2/3005,
+        location: "543 open way..."
+      }
+    },
+  tickets: {
+      1 : {
+        id: 1,
+        event_id: 2,
+        seller_id: 5,
+        order_id: 7
+      }
+    },
+    users: {
+      1: {
+        id: 1,
+        event_host_ids: [1, 5, 7],
+        name: "Frodo Quagmire",
+        attendee_events_ids: [3, 8, 10],
+      }
+    },
+    category: {
+      1: {
+        id: 1,
+        title: 'free'
+      }
+    }
+  },
+  session: {currentUserId: 25}
+}
