@@ -18,7 +18,7 @@
 | location        | string        | not null |
 | city            | string        | not null, indexed |
 | author_id       | integer       | indexed, foreign key |
-| category_id     | integer       | indexed, foreign keT |
+| category_id     | integer       | indexed, foreign key |
 
 ## tickets
 | Column Name     |  Data Type    |  Details   |
