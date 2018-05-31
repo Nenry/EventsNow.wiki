@@ -27,7 +27,7 @@
 | event_id        | integer       | not null, indexed, foreign_key |
 | seller_id       | integer       | not null, indexed, foreign_key |
 | buyer_id        | integer       | not null, indexed, foreign_key |
-| order_id        | integer       | not null, indexed, foreign_keC |
+| order_id        | integer       | not null, indexed, foreign_key |
 
 ## categories
 | Column Name     |  Data Type    |  Details   |
