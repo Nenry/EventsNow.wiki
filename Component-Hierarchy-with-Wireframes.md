@@ -24,13 +24,15 @@
 ![](https://github.com/Nenry/EventsNow/blob/master/Wireframes/SessionForm%20(2).png?raw=true)
 
 ## Event Creation/Update
-* EventNewEditContainer
+* Event Form
+ * Create Event Container
+ * Edit Event Container
     * EventEditForm +Publish/Edit Buttons
 ![](https://github.com/Nenry/EventsNow/blob/master/Wireframes/NeworEditPage.png?raw=true)
 
 
 ## Event Show Page
-* EventShowContainer
+* Event Show Container
    * Edit/Delete Buttons
 ![](https://github.com/Nenry/EventsNow/blob/master/Wireframes/ShowPage.png?raw=true)
  
