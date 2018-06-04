@@ -3,7 +3,8 @@
 * /signup
 * /events -events index/homepage
 * /events/#id -events show page
-* /users/#id -particular profile view 
+* /events/#id/edit -event edit page
+* /users/#id -self profile view 
 
 ## API Endpoints
 
@@ -15,8 +16,8 @@
 * GET /api/events -returns all events
 * GET /api/events/#id -returns particular event
 * POST /api/events -creates an event
-* DELETE/api/events/#id -deletes an event
+* DELETE /api/events/#id -deletes an event
 
-### Tickets (To be determined...)
+### Tickets
 * GET /api/tickets -gets ticket info to see how many can be remaining/sold
-* POST /api/order_id -
+* POST /api/order_id -creates new ticket with event id
