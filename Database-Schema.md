@@ -19,6 +19,7 @@
 | city            | string        | not null, indexed |
 | host_id       | integer       | indexed, foreign key |
 | category_id     | integer       | indexed, foreign key |
+| tickets_total     | integer       | indexed, foreign key |
 
 ## tickets
 | Column Name     |  Data Type    |  Details   |
