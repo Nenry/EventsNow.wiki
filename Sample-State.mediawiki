@@ -4,16 +4,18 @@
       1: {
         id: 1,
         body: "description",
-        author_id : 5,
+        host_id : 5,
         date: '5/1/2001',
-        location: "123 sesame way..."  
+        location: "123 sesame way..."
+        city: "San Francisco"
       },
       2: {
         id: 2,
         body: "description2",
-        author_id: 28,
+        host_id: 28,
         date: 10/2/3005,
         location: "543 open way..."
+        city: "Oakland"
       }
     },
   tickets: {
@@ -27,15 +29,19 @@
     users: {
       1: {
         id: 1,
-        event_host_ids: [1, 5, 7],
+        events_hosted_ids: [1, 5, 7],
         name: "Frodo Quagmire",
         attendee_events_ids: [3, 8, 10],
       }
     },
     category: {
       1: {
-        id: 1,
-        title: 'free'
+          id: 1,
+          title: 'free'
+      }
+      2: {
+         id: 2
+         title: 'music'
       }
     }
   },
