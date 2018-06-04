@@ -20,7 +20,7 @@
       1 : {
         id: 1,
         event_id: 2,
-        seller_id: 5,
+        host_id: 5,
         order_id: 7
       }
     },
