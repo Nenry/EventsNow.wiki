@@ -13,7 +13,7 @@
 
 ## Event Main Page
 * EventIndexContainer
-     * EventIndexItem + SearchBar
+     * EventIndexItem + SearchBarContainer
 ![](https://github.com/Nenry/EventsNow/blob/master/Wireframes/MainPage%20(1).png?raw=true)
 
 
