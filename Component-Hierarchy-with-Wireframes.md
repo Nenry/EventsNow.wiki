@@ -34,10 +34,10 @@
 
 ## Event Creation/Update
 * Event Form
- * Create Event Form Container
-   * Publish Button
- * Edit Event Form Container
-    * Save Button
+  * Create Event Form Container
+     * Publish Button
+  * Edit Event Form Container
+     * Save Button
 ![](https://github.com/Nenry/EventsNow/blob/master/Wireframes/NeworEditPage.png?raw=true)
 
 
