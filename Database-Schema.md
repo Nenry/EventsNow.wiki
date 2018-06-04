@@ -17,7 +17,7 @@
 | time            | string        | not null |
 | location        | string        | not null |
 | city            | string        | not null, indexed |
-| author_id       | integer       | indexed, foreign key |
+| host_id       | integer       | indexed, foreign key |
 | category_id     | integer       | indexed, foreign key |
 
 ## tickets
@@ -25,7 +25,7 @@
 | -------------   | ------------- | ---------- |
 | id              | integer       | not null, primary key |
 | event_id        | integer       | not null, indexed, foreign_key |
-| seller_id       | integer       | not null, indexed, foreign_key |
+| host_id       | integer       | not null, indexed, foreign_key |
 | buyer_id        | integer       | not null, indexed, foreign_key |
 | order_id        | integer       | not null, indexed, foreign_key |
 
