@@ -20,8 +20,9 @@
 | `body`            | text          | not null |
 | `date`            | string        | not null |
 | `time`            | string        | not null |
-| `location`        | string        | not null |
+| `adress`        | string        | not null |
 | `city`            | string        | not null, indexed |
+| `state`            | string        | not null, indexed |
 | `host_id`         | integer       | indexed, foreign key |
 | `category_id`     | integer       | indexed, foreign key |
 | `tickets_total`   | integer       | indexed, not null |
