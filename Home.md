@@ -1,3 +1,5 @@
+Welcome to EventsNow Wiki!
+
 # EventsNow Design Documents
 
 [EventsNow Live Coming Soon!](#)
