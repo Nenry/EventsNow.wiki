@@ -24,6 +24,11 @@
    * Route: `/`
    * State: `events`
 
+## UserProfile
+* 'userContainer'
+   * Route: `/users/:id`
+   * State: `events`, `tickets`, `bookmarks`
+
 ## Events
 * `eventIndexContainer` + `eventIndexItem`
      * Route: `/events`
