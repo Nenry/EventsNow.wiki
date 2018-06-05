@@ -18,21 +18,43 @@
 * NavBar
     * Components:
          * SessionButtonsContainer + SessionButtons
+              * State: `session`
 
+## Homepage
+   * Route: `/`
+   * State: `events`
 
-## Event Main Page
-* EventIndexContainer
-     * Possible different CSS depending if on main or events index page
-     * EventIndexItem + SearchBarContainer
+## Events
+* EventIndexContainer + EventIndexItem
+         * Route: `/events`
+         * State: `events`
+
+* createEventFormContainer + eventForm
+     * Route: `/events/new`
+     * State: errors.eventForm
+* editEventFormContainer + eventForm
+     * Route `/events/:id`
+          * State: errors.eventForm
+* eventShowContainer + eventShow
+     * Route: `/events/:id`
+     * State: events[:id], users[:id]
+
+## eventSearch
+*  SearchBarContainer
+   
 ![](https://github.com/Nenry/EventsNow/blob/master/Wireframes/MainPage%20(1).png?raw=true)
 
 
 ## Session Page
-* SessionContainer
-    * EmailForm
-        * SignUpForm + SignInForm
+* SessionContainer + userForm
+        * State: errors.signUp
 ![](https://github.com/Nenry/EventsNow/blob/master/Wireframes/SessionForm%20(2).png?raw=true)
 
+
+
+
+
+# Old
 ## Event Creation/Update
 * Event Form
   * Create Event Form Container
