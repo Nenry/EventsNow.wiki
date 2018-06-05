@@ -42,11 +42,11 @@
     users: {
       1: {
         id: 1,
-        first_Name: "Bruce"
-        last_Name: "Wayne
+        first_Name: "Bruce",
+        last_Name: "Wayne,
         host_event_ids: [1, 5, 7],
-        attend_event_ids: [2, 3, 8]
-        email: "SquirtleSquad@gmail.com"
+        attend_event_ids: [2, 3, 8],
+        email: "SquirtleSquad@gmail.com",
         bookmark_ids: [7, 3, 1]
       }
     },
