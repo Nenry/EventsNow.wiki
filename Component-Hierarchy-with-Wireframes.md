@@ -29,6 +29,8 @@
      * Route: `/events`
      * State: `events`
 
+![](https://github.com/Nenry/EventsNow/blob/master/Wireframes/EventsIndexContainer%20(2).png?raw=true)
+
 * `createEventFormContainer` + `eventForm`
      * Route: `/events/new`
      * State: `errors.eventForm`
