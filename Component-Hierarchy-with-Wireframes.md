@@ -25,7 +25,7 @@
    * State: `events`
 
 ## UserProfile
-* 'userContainer'
+* `userContainer`
    * Route: `/users/:id`
    * State: `events`, `tickets`, `bookmarks`
 
