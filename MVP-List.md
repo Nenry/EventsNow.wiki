@@ -13,16 +13,16 @@ EventsNow is an Eventbrite clone. Users will be able to create and discover even
    * Adequate styling
    * Smooth, bug-free navigation
    * Seeded with info to demonstrate this feature
-### 4. Registration / Tickets (06/09/18, 1 day)
+### 4. Registration / Tickets (06/10/18, 2 day)
    * Adequate styling
    * Smooth, bug-free navigation
    * Seeded with info to demonstrate this feature
-### 5. Categories (06/10/18, 1 day)
+### 5. Categories (06/12/18, 2 day)
    * Adequate styling
    * Smooth, bug-free navigation
    * Seeded with info to demonstrate this feature
-### 6. Bookmark events (06/12/18, 2 days)
+### 6. Bookmark events (06/14/18, 2 day)
    * Adequate styling
    * Smooth, bug-free navigation
    * Seeded with info to demonstrate this feature
-### 7. A production README (06/13/18, 1 day)
+### 7. A production README (06/14/18, 1 day)
