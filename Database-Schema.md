@@ -6,7 +6,7 @@
 | `email`           | string        | not null, indexed, unique |
 | `password_digest` | string        | not null |
 | `session_token`   | string        | not null, indexed, unique |
-| `host_event_ids` | integer        |  |
+| `host_event_ids`  | integer        |  |
 | `attend_event_ids` | integer      |  |
 
 * index on email, unique: true
