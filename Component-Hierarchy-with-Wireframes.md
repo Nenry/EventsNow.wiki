@@ -34,9 +34,14 @@
 * `createEventFormContainer` + `eventForm`
      * Route: `/events/new`
      * State: `errors.eventForm`
+
 * `editEventFormContainer` + `eventForm`
      * Route `/events/:id`
           * State: `errors.eventForm`
+
+![](https://github.com/Nenry/EventsNow/blob/master/Wireframes/NeworEditPage.png?raw=true)
+
+
 * `eventShowContainer` + `eventShow`
      * Route: `/events/:id`
      * State: `events[:id]`, `users[:id]`
