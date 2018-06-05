@@ -1,18 +1,9 @@
 # Function Component Hierarchy
-* Root
-    * App
-        * NavBar
-           * Search bar except when on the homepage(initial)
-           * Create Event Button
-           * Events Index Button
-           * User name/Sign Up Display
-        * MainPage
-           * EventsIndexItem List (Majority)
-           * Search bar when on initial home page
-           * Create/Edit Forms
-        * Footer
-          * Linkedin
-          * Github   
+* `Root`
+    * `App`
+        * `NavBar`
+        * `MainPage`
+        * `Footer`   
 
 ## NavBar
 * NavBar
