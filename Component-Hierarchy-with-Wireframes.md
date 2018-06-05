@@ -14,11 +14,15 @@
 ## Homepage
    * Route: `/`
    * State: `events`
+![](https://github.com/Nenry/EventsNow/blob/master/Wireframes/MainPage%20(1).png?raw=true)
+
 
 ## UserProfile
 * `userContainer`
    * Route: `/users/:id`
    * State: `events`, `tickets`, `bookmarks`
+
+![](https://github.com/Nenry/EventsNow/blob/master/Wireframes/ProfileView%20(1).png?raw=true)
 
 ## Events
 * `eventIndexContainer` + `eventIndexItem`
@@ -38,7 +42,7 @@
 ## eventSearch
 *  `SearchBarContainer`
    
-![](https://github.com/Nenry/EventsNow/blob/master/Wireframes/MainPage%20(1).png?raw=true)
+
 
 
 ## Session Page
