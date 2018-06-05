@@ -25,7 +25,7 @@
    * State: `events`
 
 ## Events
-* `eventIndexContainer` + `eventIndexItem`
+    * `eventIndexContainer` + `eventIndexItem`
          * Route: `/events`
          * State: `events`
 
