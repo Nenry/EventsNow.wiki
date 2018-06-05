@@ -47,7 +47,7 @@
 
 ## Session Page
 * `sessionContainer` + `userForm`
-        * State: `errors.signUp`
+     * State: `errors.signUp`
 ![](https://github.com/Nenry/EventsNow/blob/master/Wireframes/SessionForm%20(2).png?raw=true)
 
 
