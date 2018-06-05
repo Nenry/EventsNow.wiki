@@ -38,8 +38,7 @@
 * `editEventFormContainer` + `eventForm`
      * Route `/events/:id`
           * State: `errors.eventForm`
-
-![](https://github.com/Nenry/EventsNow/blob/master/Wireframes/NeworEditPage.png?raw=true)
+![](https://github.com/Nenry/EventsNow/blob/master/Wireframes/EventsIndexContainer%20(2).png?raw=true)
 
 
 * `eventShowContainer` + `eventShow`
