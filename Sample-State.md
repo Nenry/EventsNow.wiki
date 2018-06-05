@@ -6,7 +6,9 @@
         id: 1,
         title: "title1"
         body: "description",
-        host_id : 5,
+        host_event_ids: [5, 1],
+        attend_event_ids: [3, 2],
+        bookmark_event_ids: [2, 1], 
         date: '5/1/2001',
         address: "123 sesame way...",
         city: "San Francisco",
@@ -20,6 +22,9 @@
         id: 2,
         title: "title2"
         body: "description2",
+        host_event_ids: [5, 1],
+        attend_event_ids: [3, 2],
+        bookmark_event_ids: [2, 1], 
         host_id: 28,
         date: 10/2/3005,
         location: "543 open way...",
