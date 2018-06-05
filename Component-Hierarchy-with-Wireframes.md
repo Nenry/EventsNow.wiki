@@ -31,10 +31,10 @@
 
 * `createEventFormContainer` + `eventForm`
      * Route: `/events/new`
-     * State: errors.eventForm
+     * State: `errors.eventForm`
 * `editEventFormContainer` + `eventForm`
      * Route `/events/:id`
-          * State: errors.eventForm
+          * State: `errors.eventForm`
 * `eventShowContainer` + `eventShow`
      * Route: `/events/:id`
      * State: `events[:id]`, `users[:id]`
