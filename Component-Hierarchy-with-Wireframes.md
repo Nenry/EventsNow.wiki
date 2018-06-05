@@ -44,6 +44,7 @@
 * `eventShowContainer` + `eventShow`
      * Route: `/events/:id`
      * State: `events[:id]`, `users[:id]`
+![](https://github.com/Nenry/EventsNow/blob/master/Wireframes/ShowPage%204.png?raw=true)
 
 ## eventSearch
 *  `SearchBarContainer`
@@ -60,20 +61,7 @@
 
 
 
-# Old
-## Event Creation/Update
-* Event Form
-  * Create Event Form Container
-     * Publish Button
-  * Edit Event Form Container
-     * Save Button
-![](https://github.com/Nenry/EventsNow/blob/master/Wireframes/NeworEditPage.png?raw=true)
 
-
-## Event Show Page
-* Event Show Container
-   * Edit/Delete Buttons
-![](https://github.com/Nenry/EventsNow/blob/master/Wireframes/ShowPage.png?raw=true)
  
 
 
