@@ -1,7 +1,8 @@
 ## Frontend Routes
+* / - Homepage
 * /login
 * /signup
-* /events -events index/homepage
+* /events -events index
 * /events/new -Creates new event
 * /events/:id -events show page
 * /events/:id/edit -event edit page
