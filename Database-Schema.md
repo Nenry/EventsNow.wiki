@@ -8,7 +8,7 @@
 | `session_token`   | string        | not null, indexed, unique |
 
 * index on `email, unique: true`
-* index on 'session_token, unique: true`
+* index on `session_token, unique: true`
 
 ## `events`
 | Column Name     |  Data Type    |  Details   |
