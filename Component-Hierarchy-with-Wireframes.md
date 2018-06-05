@@ -25,29 +25,29 @@
    * State: `events`
 
 ## Events
-* EventIndexContainer + EventIndexItem
+* `eventIndexContainer` + `eventIndexItem`
          * Route: `/events`
          * State: `events`
 
-* createEventFormContainer + eventForm
+* `createEventFormContainer` + `eventForm`
      * Route: `/events/new`
      * State: errors.eventForm
-* editEventFormContainer + eventForm
+* `editEventFormContainer` + `eventForm`
      * Route `/events/:id`
           * State: errors.eventForm
-* eventShowContainer + eventShow
+* `eventShowContainer` + `eventShow`
      * Route: `/events/:id`
-     * State: events[:id], users[:id]
+     * State: `events[:id]`, `users[:id]`
 
 ## eventSearch
-*  SearchBarContainer
+*  `SearchBarContainer`
    
 ![](https://github.com/Nenry/EventsNow/blob/master/Wireframes/MainPage%20(1).png?raw=true)
 
 
 ## Session Page
-* SessionContainer + userForm
-        * State: errors.signUp
+* `sessionContainer` + `userForm`
+        * State: `errors.signUp`
 ![](https://github.com/Nenry/EventsNow/blob/master/Wireframes/SessionForm%20(2).png?raw=true)
 
 
