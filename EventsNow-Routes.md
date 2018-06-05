@@ -2,9 +2,10 @@
 * /login
 * /signup
 * /events -events index/homepage
-* /events/#id -events show page
-* /events/#id/edit -event edit page
-* /users/#id -self profile view 
+* /events/new -Creates new event
+* /events/:id -events show page
+* /events/:id/edit -event edit page
+* /users/:id -self profile view 
 
 ## API Endpoints
 
