@@ -14,8 +14,8 @@
 ## Homepage
    * Route: `/`
    * State: `events`
-![](https://github.com/Nenry/EventsNow/blob/master/Wireframes/MainPage%20(1).png?raw=true)
 
+![](https://github.com/Nenry/EventsNow/blob/master/Wireframes/MainPage%20(1)%20copy.png?raw=true)
 
 ## UserProfile
 * `userContainer`
