@@ -1,5 +1,5 @@
 
-## users
+## `users`
 | Column Name     |  Data Type    |  Details   |
 | -------------   | ------------- | ---------- |
 | id              | integer       | not null, primary key |
@@ -7,7 +7,7 @@
 | password_digest | string        | not null |
 | session_token   | string        | not null, indexed, unique |
 
-## events
+## `events`
 | Column Name     |  Data Type    |  Details   |
 | -------------   | ------------- | ---------- |
 | id              | integer       | not null, primary key |
@@ -21,7 +21,7 @@
 | category_id     | integer       | indexed, foreign key |
 | tickets_total     | integer       | indexed, not null |
 
-## tickets
+## `tickets`
 | Column Name     |  Data Type    |  Details   |
 | -------------   | ------------- | ---------- |
 | id              | integer       | not null, primary key |
@@ -30,7 +30,7 @@
 | buyer_id        | integer       | not null, indexed, foreign_key |
 | order_id        | integer       | not null, indexed, foreign_key |
 
-## categories
+## `categories`
 | Column Name     |  Data Type    |  Details   |
 | -------------   | ------------- | ---------- |
 | id              | integer       | not null, primary key |
