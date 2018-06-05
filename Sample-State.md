@@ -1,4 +1,5 @@
 {
+
  entities: {
     events: {
       1: {
@@ -29,9 +30,10 @@
     users: {
       1: {
         id: 1,
-        events_hosted_ids: [1, 5, 7],
+        host_events_ids: [1, 5, 7],
         name: "Frodo Quagmire",
-        attendee_events_ids: [3, 8, 10],
+        attend_event_ids: [3, 8, 10],
+        bookmark_ids: [7, 3, 1]
       }
     },
     category: {
@@ -45,5 +47,14 @@
       }
     }
   },
-  session: {currentUserId: 25}
+  session: {
+    currentUserId: 25
+  },
+  ui: {
+    loading: true/false
+  }
+  errors: {
+    login: ["Credentials do not match"],
+    eventForm: ["Title cannot be blank"]
+  }
 }
