@@ -41,8 +41,8 @@
     users: {
       1: {
         id: 1,
-        first_Name: "Bruce",
-        last_Name: "Wayne",
+        first_name: "Bruce",
+        last_name: "Wayne",
         host_event_ids: [1, 5, 7],
         attend_event_ids: [2, 3, 8],
         email: "SquirtleSquad@gmail.com",
