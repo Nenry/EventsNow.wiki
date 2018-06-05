@@ -25,9 +25,9 @@
    * State: `events`
 
 ## Events
-    * `eventIndexContainer` + `eventIndexItem`
-         * Route: `/events`
-         * State: `events`
+* `eventIndexContainer` + `eventIndexItem`
+     * Route: `/events`
+     * State: `events`
 
 * `createEventFormContainer` + `eventForm`
      * Route: `/events/new`
