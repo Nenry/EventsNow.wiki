@@ -1,6 +1,5 @@
 ```javascript
 {
-
  entities: {
     events: {
       1: {
