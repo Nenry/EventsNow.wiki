@@ -8,6 +8,7 @@
 | `session_token`   | string        | not null, indexed, unique |
 | `host_event_ids`  | integer        |  |
 | `attend_event_ids` | integer      |  |
+| `bookmark_ids`     | integer      |  |
 
 * index on email, unique: true
 * index on session_token, unique: true
