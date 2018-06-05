@@ -1,4 +1,5 @@
-`{
+```javascript
+{
 
  entities: {
     events: {
@@ -57,4 +58,5 @@
     login: ["Credentials do not match"],
     eventForm: ["Title cannot be blank"]
   }
-}`
+}
+```
