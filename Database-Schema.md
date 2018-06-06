@@ -12,8 +12,8 @@
 | `attend_event_ids` | integer      |  |
 | `bookmark_ids`     | integer      |  |
 
-* index on email, unique: true
-* index on session_token, unique: true
+* index on `email, unique: true`
+* index on `session_token, unique: true`
 
 ## `events`
 | Column Name     |  Data Type    |  Details   |
@@ -32,10 +32,10 @@
 | `img_url`         | string        | not null |
 | `price`           | integer       | not null|
 
-* index on title, unique: true 
-* host_id belongs to a user
+* index on `title, unique: true `
+* `host_id` belongs to a user
 * index on city for quick searching
-* category_id belongs to a category
+* `category_id` belongs to a category
 
 
 
@@ -47,8 +47,8 @@
 | `type`            | string        | not null
 | `buyer_id`        | integer       | not null, indexed, foreign_key |
 
-* indexed on event_id and is a foreign key an event
-* indexed on buyer_id and is a foreign key for a user
+* indexed on `event_id` and is a foreign key an event
+* indexed on `buyer_id` and is a foreign key for a user
 
 ## `categories`
 | Column Name     |  Data Type    |  Details   |
@@ -56,7 +56,7 @@
 | `id`              | integer       | not null, primary key |
 | `title`           | string        | not null, indexed, unique |
 
-* indexed on title, unique: true
+* indexed on `title, unique: true`
 
 ## `bookmarks`
 | Column Name     |  Data Type    |  Details   |
@@ -65,5 +65,5 @@
 | `event_id`        | integer       | not null, indexed, foreign key |
 | `user_id`         | integer       | not null, indexed, foreign key |
 
-* indexed event_id, foreign key for an event
-* indexed user_id, foreign key for a user
+* indexed `event_id`, foreign key for an event
+* indexed `user_id`, foreign key for a user
