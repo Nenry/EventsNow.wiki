@@ -22,9 +22,10 @@
 * `PATCH /api/events/:id` -updates an event
 
 ### Tickets
-* `GET /api/tickets` -gets ticket info to see how many can be remaining/sold
-* `POST /api/order_id` -creates new ticket with event id
+* `POST /api/tickets/:ticketid` -creates new ticket
+* `DELETE /api/tickets/:ticketid` -deletes ticket 
+
 
 ### Bookmarks
-* `GET /api/users/:userid/bookmarks`
-* `POST /api/users/:userid/bookmarks`
+* `DELETE /api/bookmarks/:bookmarkid
+* `POST /api/bookmarks`
