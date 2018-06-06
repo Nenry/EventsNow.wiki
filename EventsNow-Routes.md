@@ -27,5 +27,5 @@
 
 
 ### Bookmarks
-* `DELETE /api/bookmarks/:bookmarkid
+* `DELETE /api/bookmarks/:bookmarkid`
 * `POST /api/bookmarks`
