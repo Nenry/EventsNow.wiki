@@ -11,6 +11,7 @@
 | `host_event_ids`  | integer        |  |
 | `attend_event_ids` | integer      |  |
 | `bookmark_ids`     | integer      |  |
+| `img_url` | string        | not null |
 
 * index on `email, unique: true`
 * index on `session_token, unique: true`
