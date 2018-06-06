@@ -45,7 +45,6 @@
 | -------------   | ------------- | ---------- |
 | `id`              | integer       | not null, primary key |
 | `event_id`        | integer       | not null, indexed, foreign_key |
-| `type`            | string        | not null
 | `buyer_id`        | integer       | not null, indexed, foreign_key |
 
 * indexed on `event_id` and is a foreign key an event
