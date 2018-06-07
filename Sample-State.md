@@ -45,7 +45,7 @@
         firstName: "Bruce",
         lastName: "Wayne",
         hostEventIds: [1, 5, 7],
-        attendEvent_ids: [2, 3, 8],
+        attendEventIds: [2, 3, 8],
         bookmarkIds: [7, 3, 1]
       }
     },
