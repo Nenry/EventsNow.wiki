@@ -19,7 +19,7 @@
         id: 2,
         title: "title2"
         body: "description2",
-        host_id: 28,
+        hostId: 28,
         date: 10/2/3005,
         location: "543 open way...",
         city: "Oakland",
@@ -33,20 +33,20 @@
   tickets: {
       1 : {
         id: 1,
-        event_id: 2,
+        eventId: 2,
         type: 'profit'/'free'/'donation',
-        buyer_id: 7
+        buyerId: 7
       }
     },
     users: {
       1: {
         id: 1,
         email: "SquirtleSquad@gmail.com",
-        first_name: "Bruce",
-        last_name: "Wayne",
-        host_event_ids: [1, 5, 7],
-        attend_event_ids: [2, 3, 8],
-        bookmark_ids: [7, 3, 1]
+        firstName: "Bruce",
+        lastName: "Wayne",
+        hostEventIds: [1, 5, 7],
+        attendEvent_ids: [2, 3, 8],
+        bookmarkIds: [7, 3, 1]
       }
     },
     category: {
