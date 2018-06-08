@@ -30,7 +30,7 @@
 | `host_id`         | integer       | indexed, foreign key |
 | `category_id`     | integer       | indexed, foreign key |
 | `tickets_total`   | integer       | indexed, not null |
-| `event_img_url`         | string        | not null |
+| `img_url`         | string        | not null |
 | `price`           | integer       | not null|
 
 * index on `title, unique: true `
