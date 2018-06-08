@@ -24,7 +24,7 @@
 | `body`            | text          | not null |
 | `date`            | string        | not null |
 | `time`            | string        | not null |
-| `adress`        | string        | not null |
+| `address`        | string        | not null |
 | `city`            | string        | not null, indexed |
 | `state`            | string        | not null, indexed |
 | `host_id`         | integer       | indexed, foreign key |
