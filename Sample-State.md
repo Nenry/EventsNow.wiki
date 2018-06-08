@@ -11,7 +11,7 @@
         city: "San Francisco",
         state: "CA",
         categoryId: 1,
-        ticketsTotal: 500,
+        ticketsLeftl: 500,
         price: 0
         imgUrl: 'flicker.com/img/2'
       },
