@@ -55,8 +55,9 @@
 | -------------   | ------------- | ---------- |
 | `id`              | integer       | not null, primary key |
 | `title`           | string        | not null, indexed, unique |
-
+| event_id .       | integer  | not null, index |
 * indexed on `title, unique: true`
+* Belongs to an event
 
 ## `bookmarks`
 | Column Name     |  Data Type    |  Details   |
